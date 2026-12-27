@@ -11,7 +11,7 @@ RUN tar zxvf smartmontools.tar.gz
 WORKDIR /smartmontools-${SMARTMONTOOLS_VERSION//_/.}
 RUN ./configure --prefix=/smartmontools-install LDFLAGS="-static" && make && make install
 
-FROM ghcr.io/analogj/scrutiny:v0.10.0-collector@sha256:372493d3edf473571b806efb5922e8868537af644b3817536695cae05abd4f2c
+FROM ghcr.io/analogj/scrutiny:v0.11.0-collector@sha256:1f7fdf5309fdf29f9c5acc9e93eb6e862f6b7a69052d4fbc871de82f1d6b2f78
 
 LABEL authors="kvanzuijlen"
 
